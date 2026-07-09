@@ -143,17 +143,16 @@
     </div>
 
     <script>
-        // Core Curated Variety List of Web Deployment Games
         const realGames = [
             { name: "PolyTrack", url: "https://polytrack.io", icon: "🏎️" },
             { name: "Retro Bowl", url: "https://github.io", icon: "🏈" },
             { name: "Slope", url: "https://github.io", icon: "🟢" },
-            { name: "Run 3", url: "https://runner-3.github.io/", icon: "🏃" },
+            { name: "Run 3", url: "https://github.io", icon: "🏃" },
             { name: "Cookie Clicker", url: "https://jsdelivr.net", icon: "🍪" },
             { name: "Crossy Road", url: "https://github.io", icon: "🐔" },
             { name: "Tetris", url: "https://github.io", icon: "🧱" },
             { name: "2048", url: "https://github.io", icon: "🔢" },
-            { name: "Tunnel Rush", url: "https://tunnelrush-unblocked.github.io/", icon: "🌀" },
+            { name: "Tunnel Rush", url: "https://github.io", icon: "🌀" },
             { name: "Shell Shockers", url: "https://github.io", icon: "🥚" },
             { name: "Smash Karts", url: "https://smashkarts.io", icon: "🛒" },
             { name: "1v1.LOL", url: "https://1v1.lol", icon: "🔫" },
@@ -166,8 +165,8 @@
             { name: "BitLife", url: "https://bitlifeonline.com", icon: "💼" },
             { name: "Pac-Man", url: "https://pacman.com", icon: "🟡" },
             { name: "Sonic Mania", url: "https://sega.com", icon: "🦔" },
-            { name: "Super Mario 64", url: "https://mathadventure1.github.io/sm64/sm64/index.html", icon: "🍄" },
-            { name: "Pokemon Emerald", url: "https://cattn.github.io/gba/", icon: "⚡" },
+            { name: "Super Mario 64", url: "https://github.io", icon: "🍄" },
+            { name: "Pokemon Emerald", url: "https://github.io", icon: "⚡" },
             { name: "Doom Classic", url: "https://js-dos.com", icon: "🔥" },
             { name: "Minecraft Classic", url: "https://minecraft.net", icon: "🟩" },
             { name: "Paper.io 2", url: "https://paper-io.com", icon: "📝" },
@@ -199,7 +198,6 @@
 
         const catalog = document.getElementById('catalog');
 
-        // Loop array engine up to the absolute speed threshold (5,000)
         for (let i = 1; i <= 5000; i++) {
             let gameData;
             if (i <= realGames.length) {
@@ -240,3 +238,8 @@
             const frame = document.getElementById('gameFrame');
             frame.src = '';
             frame.style.display = 'none';
+            document.getElementById('closeGame').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
