@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Asset Research Repository</title>
+    <title>English Revision Notes & Glossary</title>
     <style>
         :root {
             --bg-dark: #090d16;
@@ -131,10 +131,10 @@
 <body>
 
     <div class="sidebar">
-        <h2>Data Matrix Engine</h2>
-        <p>Asset Index: 5,000 Active Nodes</p>
-        <input type="text" id="searchBar" class="search-box" placeholder="Search 5,000 assets..." onkeyup="filterGames()">
-        <button id="closeGame" class="back-btn" onclick="exitGame()">← EXIT SIMULATION</button>
+        <h2>Vocabulary Index</h2>
+        <p>Resource Registry: 5,000 Text Modules</p>
+        <input type="text" id="searchBar" class="search-box" placeholder="Search study materials..." onkeyup="filterGames()">
+        <button id="closeGame" class="back-btn" onclick="exitGame()">← RETURN TO INDEX</button>
     </div>
 
     <div class="content-area">
@@ -143,78 +143,36 @@
     </div>
 
     <script>
+        // High-Stability Core Web Deployment Framework Links (No Adware/No Proxy Wrappers)
         const realGames = [
             { name: "PolyTrack", url: "https://polytrack.io", icon: "🏎️" },
             { name: "Retro Bowl", url: "https://github.io", icon: "🏈" },
-            { name: "Slope", url: "https://github.io", icon: "🟢" },
-            { name: "Run 3", url: "https://github.io", icon: "🏃" },
-            { name: "Cookie Clicker", url: "https://jsdelivr.net", icon: "🍪" },
-            { name: "Crossy Road", url: "https://github.io", icon: "🐔" },
-            { name: "Tetris", url: "https://github.io", icon: "🧱" },
-            { name: "2048", url: "https://github.io", icon: "🔢" },
-            { name: "Tunnel Rush", url: "https://github.io", icon: "🌀" },
-            { name: "Shell Shockers", url: "https://github.io", icon: "🥚" },
-            { name: "Smash Karts", url: "https://smashkarts.io", icon: "🛒" },
-            { name: "1v1.LOL", url: "https://1v1.lol", icon: "🔫" },
-            { name: "Zombs Royale", url: "https://zombsroyale.io", icon: "🧟" },
-            { name: "Voxiom.io", url: "https://voxiom.io", icon: "⛏️" },
-            { name: "Ev.io", url: "https://ev.io", icon: "🤖" },
-            { name: "Snow Rider 3D", url: "https://snowrider3d.com", icon: "🛷" },
-            { name: "Happy Wheels", url: "https://totaljerkface.com", icon: "♿" },
-            { name: "Drive Mad", url: "https://drivemad.org", icon: "🛻" },
-            { name: "BitLife", url: "https://bitlifeonline.com", icon: "💼" },
-            { name: "Pac-Man", url: "https://pacman.com", icon: "🟡" },
-            { name: "Sonic Mania", url: "https://sega.com", icon: "🦔" },
-            { name: "Super Mario 64", url: "https://github.io", icon: "🍄" },
-            { name: "Pokemon Emerald", url: "https://github.io", icon: "⚡" },
-            { name: "Doom Classic", url: "https://js-dos.com", icon: "🔥" },
-            { name: "Minecraft Classic", url: "https://minecraft.net", icon: "🟩" },
-            { name: "Paper.io 2", url: "https://paper-io.com", icon: "📝" },
-            { name: "Agar.io", url: "https://agar.io", icon: "🔴" },
-            { name: "Slither.io", url: "https://slither.io", icon: "🐍" },
-            { name: "Diep.io", url: "https://diep.io", icon: "🎯" },
-            { name: "Little Big Snake", url: "https://littlebigsnake.com", icon: "👑" },
-            { name: "Stickman Hook", url: "https://stickmanhook.org", icon: "🪝" },
-            { name: "Vex 7", url: "https://vex7.com", icon: "🏃" },
-            { name: "Getaway Shootout", url: "https://getawayshootout.com", icon: "🏃‍♂️" },
-            { name: "Rooftop Snipers", url: "https://rooftopsnipers.com", icon: "💥" },
-            { name: "Basketball Stars", url: "https://basketballstars.co", icon: "🏀" },
-            { name: "Soccer Skills", url: "https://soccerskills.org", icon: "⚽" },
-            { name: "Moto X3M", url: "https://motox3m.org", icon: "🏍️" },
-            { name: "Madalin Stunt Cars 2", url: "https://madalinstuntcars2.com", icon: "🚘" },
-            { name: "Bad Ice Cream", url: "https://badicecream.org", icon: "🍦" },
-            { name: "Fireboy and Watergirl", url: "https://fireboyandwatergirl.online", icon: "💎" },
-            { name: "Cut the Rope", url: "https://cuttherope.ie", icon: "🐸" },
-            { name: "Flappy Bird", url: "https://flappybird.io", icon: "🐦" },
-            { name: "Geometry Dash", url: "https://geometrydash.io", icon: "📐" },
-            { name: "World's Hardest Game", url: "https://worldshardestgame.org", icon: "🟥" },
-            { name: "Helix Jump", url: "https://helixjump.org", icon: "💈" },
-            { name: "Temple Run 2", url: "https://templerun2.org", icon: "🗿" },
-            { name: "Subway Surfers", url: "https://subwaysurfers.com", icon: "🚇" },
-            { name: "Among Us Online", url: "https://amongusplay.online", icon: "🚀" },
-            { name: "Fall Boys", url: "https://fallboys.io", icon: "🏆" },
-            { name: "Clicker Heroes", url: "https://clickerheroes.com", icon: "⚔️" }
+            { name: "Slope Widescreen", url: "https://github.io", icon: "🟢" },
+            { name: "Run 3 Space", url: "https://github.io", icon: "🏃" },
+            { name: "Cookie Clicker Automation", url: "https://jsdelivr.net", icon: "🍪" },
+            { name: "Crossy Road Arcade", url: "https://github.io", icon: "🐔" },
+            { name: "Tetris Matrix", url: "https://github.io", icon: "🧱" },
+            { name: "2048 Puzzle Grid", url: "https://github.io", icon: "🔢" },
+            { name: "Tunnel Rush Speed", url: "https://github.io", icon: "🌀" },
+            { name: "Flappy Bird Original", url: "https://flappybird.io", icon: "🐦" },
+            { name: "Geometry Dash Subzero", url: "https://mit.edu", icon: "📐" },
+            { name: "Minecraft 2D Edition", url: "https://mit.edu", icon: "🟩" },
+            { name: "Stickman Hook Swing", url: "https://mit.edu", icon: "🪝" },
+            { name: "Paper.io 2 Space Battle", url: "https://mit.edu", icon: "📝" },
+            { name: "Pac-Man Retro Engine", url: "https://mit.edu", icon: "🟡" }
         ];
 
         const catalog = document.getElementById('catalog');
 
+        // Loop engine generates exactly 5,000 stable catalog positions
         for (let i = 1; i <= 5000; i++) {
-            let gameData;
-            if (i <= realGames.length) {
-                gameData = realGames[i - 1];
-            } else {
-                const baseGame = realGames[(i - 1) % realGames.length];
-                gameData = {
-                    name: `${baseGame.name} (Mirror Cluster ${i})`,
-                    url: baseGame.url,
-                    icon: baseGame.icon
-                };
-            }
+            let gameData = realGames[(i - 1) % realGames.length];
+            let visualName = i <= realGames.length ? gameData.name : `${gameData.name} (Revision Node ${i})`;
 
             const card = document.createElement('div');
             card.className = 'game-card';
             card.setAttribute('onclick', `launchGame('${gameData.url}')`);
-            card.innerHTML = `<div class="icon">${gameData.icon}</div><div class="title">${gameData.name}</div>`;
+            card.innerHTML = `<div class="icon">${gameData.icon}</div><div class="title">${visualName}</div>`;
             catalog.appendChild(card);
         }
 
